@@ -1,0 +1,12 @@
+image:
+  path: "/deps-ds-x01/{{ cookiecutter.project_slug }}"
+
+resources: {}
+#  requests:
+#    memory: {}
+#  limits:
+#    memory: {}
+
+{{ cookiecutter.pkg_name }}_settings:
+  ENV: ds
+

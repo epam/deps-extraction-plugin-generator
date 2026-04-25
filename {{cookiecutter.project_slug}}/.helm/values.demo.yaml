@@ -1,0 +1,7 @@
+image:
+  path: "/deps-demo-x01/{{ cookiecutter.project_slug }}"
+resources: {}
+
+{{ cookiecutter.pkg_name }}_settings:
+  ENV: demo
+
